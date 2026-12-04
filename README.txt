@@ -25,5 +25,3 @@ Version 3.2: No Mercy-inspired black-framed playing cards for UNO and all tradit
 Version 3.3: Durak-only gameplay redesign. Dedicated stock/trump/discard rail, attack progress, readable attack-defense pairs, compact player seats, larger mobile hand. All existing rules, score storage and game modes preserved. Upload all extracted files.
 
 Version 3.4: Durak opening deal is animated card by card, with input locked until complete. Default hand sort is ascending rank with all trumps at the end, also in ascending rank. Sort toggles back to deal order. Reduced Motion skips the opening animation.
-
-Version 3.5: streamlined menus, game tables, controls, score strips and rules windows. Existing gameplay code, card artwork and animations retained.

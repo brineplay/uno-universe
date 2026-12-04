@@ -1,0 +1,12 @@
+(function(){'use strict';
+const reduced=()=>window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const poses=new WeakMap();
+function pose(c){if(!poses.has(c))poses.set(c,{x:(Math.random()-.5)*12,y:(Math.random()-.5)*9,a:(Math.random()-.5)*24});return poses.get(c)}
+function style(c){const p=pose(c);return `translate(${p.x.toFixed(2)}px,${p.y.toFixed(2)}px) rotate(${p.a.toFixed(2)}deg)`}
+function stack(cards,face,hidden=false){const recent=cards.slice(-5);return recent.length?'<div class="motion-pile">'+recent.slice().reverse().map((c,i)=>face(c,'pile-layer '+(i===0?'pile-top':'' )).replace('class="','style="--pile-pose:'+style(c)+';z-index:'+(recent.length-i)+'" class="')).join('')+'</div>':''}
+function box(e){if(!e)return null;let r=e.getBoundingClientRect();return r.width&&r.height?{left:r.left,top:r.top,width:r.width,height:r.height}:null}
+function center(r,w,h){return {left:r.left+(r.width-w)/2,top:r.top+(r.height-h)/2,width:w,height:h}}
+function animate(e,frames,ms,delay=0){if(reduced()||typeof e.animate!=='function')return Promise.resolve();let a=e.animate(frames,{duration:ms,delay,easing:'cubic-bezier(.22,.75,.25,1)',fill:'both'});return new Promise(resolve=>{let done=false;const finish=()=>{if(done)return;done=true;clearTimeout(timer);a.cancel();resolve()};let timer=setTimeout(finish,ms+delay+100);a.onfinish=finish;a.oncancel=finish})}
+async function flight(e,f,t,{ms=340,flip=false,reveal=null,angle=0,delay=0}={}){if(!f||!t||reduced())return;let x=t.left-f.left+(t.width-f.width)/2,y=t.top-f.top+(t.height-f.height)/2,scale=t.width/f.width;Object.assign(e.style,{left:f.left+'px',top:f.top+'px',width:f.width+'px',height:f.height+'px',margin:'0',transformOrigin:'center'});e.classList.add('fly','motion-flight');document.body.appendChild(e);let tr=(k,l,a,s,ry=0)=>`translate3d(${x*k}px,${y*k+l}px,0) rotate(${a}deg) scale(${s}) rotateY(${ry}deg)`;let timer;if(flip&&reveal)timer=setTimeout(()=>{if(e.isConnected)reveal()},delay+ms*.43);try{await animate(e,[{transform:tr(0,0,0,1),offset:0},{transform:tr(.42,-Math.min(24,Math.hypot(x,y)*.08),angle*.4,(1+scale)/2,flip?88:0),offset:.43},{transform:tr(.84,-4,angle*1.1,scale*1.025),offset:.82},{transform:tr(1,0,angle,scale),offset:1}],ms,delay)}finally{clearTimeout(timer);e.remove()}}
+function clear(){document.querySelectorAll('.motion-flight').forEach(e=>e.remove())}
+window.CardMotion={pose,style,stack,box,center,animate,flight,reduced,clear};})();

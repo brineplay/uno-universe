@@ -1,4 +1,4 @@
-CARD UNIVERSE v2.5
+CARD UNIVERSE v2.9
 
 Upload all extracted files to your existing GitHub Pages repository root, replacing prior files. Open online after deployment; reload or close/reopen the installed app to pick up the new offline cache.
 
@@ -7,3 +7,11 @@ All non-UNO games now allow 1–3 bots. Twenty-One and Blackjack use a points-on
 New: explicit opponent buttons and a player-count preview. Rematches preserve the original match configuration. New offline cache and versioned scripts. UNO Teams requires three bots.
 
 Version 2.5: bots use James, Michael and Alex in English, and Иван, Дмитрий and Сергей in Russian. Player slots and saved scores remain unchanged when switching languages.
+
+Version 2.6: UNO Teams empty hands skip turns; transfers round down, and drawing reactivates an empty-handed teammate. Both empty hands win. Open-hand team variant otherwise unchanged.
+
+Version 2.7: Transfer Durak permits transfers with two active players, including the endgame, provided the recipient can defend the entire attack and no card has been beaten. Throw-in rules are unchanged.
+
+Version 2.8: Combined Durak preset uses the existing transfer plus all-player throw-in rules. Extra throw-ins on pickup is enabled by default for all variants: the attack cap becomes six after a defender gives up, regardless of starting hand size. Disable the checkbox to restore the conventional cap. Only matching table ranks can be added.
+
+Version 2.9: smoother card flights, stable randomized discard piles, visible stock stacks, motion for standard card games, and reduced-motion support. Visual only; game rules unchanged.

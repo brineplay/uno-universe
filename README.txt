@@ -1,2 +1,3 @@
-CARD UNIVERSE 2.0
+CARD UNIVERSE 2.1
+New: English / Русский selector in the rules popups. Language preference is shared between games on the same website. Game interface and card artwork remain in English.
 Upload the CONTENTS of this ZIP to the root of your existing GitHub Pages main branch. Replace index.html, sw.js, manifest.webmanifest and icons. Include uno.html and games.js. Commit and let GitHub Pages deploy. Open the existing URL in Safari online, reload and confirm Offline ready. Add to Home Screen if needed. Existing installed apps may keep the old icon/name until reinstalled. All 11 existing UNO modes are preserved, with their previous simplifications. Durak includes throw-in and transfer variants with all-player throw-ins, no optional trump exchange; Crazy Eights uses one-draw; War shuffles won piles. Offline availability depends on device storage and browser caching.

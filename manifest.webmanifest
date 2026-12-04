@@ -1,12 +1,12 @@
 {
   "id": "./",
-  "name": "UNO Universe",
-  "short_name": "UNO Universe",
+  "name": "Card Universe",
+  "short_name": "Card Universe",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#10111c",
-  "theme_color": "#10111c",
+  "background_color": "#101522",
+  "theme_color": "#101522",
   "icons": [
     {
       "src": "icon-192.png",

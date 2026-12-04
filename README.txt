@@ -1,9 +1,9 @@
-CARD UNIVERSE v2.2
+CARD UNIVERSE v2.5
 
-Upload every file inside this ZIP to the root of your existing GitHub Pages repository. Do not upload the ZIP itself. Keep index.html, uno.html, games.js, i18n.js, sw.js, manifest.webmanifest and both PNG icons together. Commit changes, allow Pages to deploy, and open the website while online. Refresh or close/reopen the installed web app if the previous version remains visible. The service worker cache version has been incremented. No Terminal needed.
+Upload all extracted files to your existing GitHub Pages repository root, replacing prior files. Open online after deployment; reload or close/reopen the installed app to pick up the new offline cache.
 
-Use the RU / EN button at the top of either launcher to change the app language. Rules still have their own language selector. Preferences are stored locally on the website.
+All non-UNO games now allow 1–3 bots. Twenty-One and Blackjack use a points-only multiplayer house variant; each bot plays its own hand. War supports 2–4 players. A persistent scoreboard records completed rounds, wins and draws per game, player count and Durak variant. Replay retains scores; Reset score clears the current scoreboard. No real-money betting. UNO gameplay is unchanged.
 
-New games: Russian Twenty-One (Ochko), Blackjack, Devyatka, Akulina. Both 21 games are points-only, no wagering. They use documented simplified house rules. Existing UNO adaptations are unchanged. Full-match testing for all variants and physical iPhone offline caching remain unverified.
+New: explicit opponent buttons and a player-count preview. Rematches preserve the original match configuration. New offline cache and versioned scripts. UNO Teams requires three bots.
 
-Open the site once online before attempting offline play.
+Version 2.5: bots use James, Michael and Alex in English, and Иван, Дмитрий and Сергей in Russian. Player slots and saved scores remain unchanged when switching languages.

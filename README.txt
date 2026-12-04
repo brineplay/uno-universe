@@ -1,0 +1,2 @@
+UNO Universe v1.1 — fan-made offline web app
+Upload the contents of this folder to a public GitHub repository. In Settings > Pages, choose Deploy from a branch, main, /(root), Save. Open the HTTPS site in Safari, wait for Offline ready, then Share > Add to Home Screen. Launch from the icon while online once and check offline mode. No Terminal required. Browser storage may be cleared by iOS. Existing game editions include simplified adaptations.

@@ -1,4 +1,4 @@
-CARD UNIVERSE v2.9
+CARD UNIVERSE v3.0
 
 Upload all extracted files to your existing GitHub Pages repository root, replacing prior files. Open online after deployment; reload or close/reopen the installed app to pick up the new offline cache.
 
@@ -15,3 +15,5 @@ Version 2.7: Transfer Durak permits transfers with two active players, including
 Version 2.8: Combined Durak preset uses the existing transfer plus all-player throw-in rules. Extra throw-ins on pickup is enabled by default for all variants: the attack cap becomes six after a defender gives up, regardless of starting hand size. Disable the checkbox to restore the conventional cap. Only matching table ranks can be added.
 
 Version 2.9: smoother card flights, stable randomized discard piles, visible stock stacks, motion for standard card games, and reduced-motion support. Visual only; game rules unchanged.
+
+Version 3.0: frame-driven card flights, visible Skip, Reverse, draw and other action effects. Motion defaults to full and can be reduced with the Motion setting.

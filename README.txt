@@ -17,3 +17,9 @@ Version 2.8: Combined Durak preset uses the existing transfer plus all-player th
 Version 2.9: smoother card flights, stable randomized discard piles, visible stock stacks, motion for standard card games, and reduced-motion support. Visual only; game rules unchanged.
 
 Version 3.0: frame-driven card flights, visible Skip, Reverse, draw and other action effects. Motion defaults to full and can be reduced with the Motion setting.
+
+Version 3.1: redesigned responsive library, table, cards, scoreboards and dialogs. Upload all files, including design.css. Existing rules and game engine unchanged.
+
+Version 3.2: No Mercy-inspired black-framed playing cards for UNO and all traditional games, custom white action icons and rank/suit faces. Game rules unchanged. Upload every extracted file.
+
+Version 3.3: Durak-only gameplay redesign. Dedicated stock/trump/discard rail, attack progress, readable attack-defense pairs, compact player seats, larger mobile hand. All existing rules, score storage and game modes preserved. Upload all extracted files.
